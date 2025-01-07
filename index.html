@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Селектори</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Застосовується до тегу h1, вага 1</h1>
+
+
+    <p class="class-selector">Застосовується до класу class-selector, вага 10</p>
+
+
+    <div id="id-selector">Застосовується до ID id-selector, вага 100</div>
+
+
+    <input type="text" placeholder="Застосовується до атрибуту placeholder, вага 11">
+
+
+    <div class="parent">
+        <span>Застосовується до вкладеного селектора div.parent span, вага 21</span>
+    </div>
+
+
+    <div>
+        <p>Застосовується до тегів p, вкладених у div, на першому рівні, вага 2</p>
+    </div>
+
+
+    <div class="combo">
+        <p class="combo-class">Застосовується до комбінації div.combo > p.combo-class, вага 21</p>
+    </div>
+
+
+    <section>
+        <p class="special">Застосовується до комбінації section > p.special, вага 11</p>
+    </section>
+
+
+    <div id="combo-id" data-info="info">
+        <p>Застосовується до комбінації #combo-id[data-info="info"] p, вага 101</p>
+    </div>
+
+
+    <div id="main" class="container">
+        <p data-custom="custom">Застосовується до комбінації div#main.container p[data-custom="custom"], вага 111</p>
+    </div>
+</body>
+
+</html>

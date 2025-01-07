@@ -1,0 +1,42 @@
+
+h1 {
+    color: rgb(62, 63, 145); 
+}
+
+.class-selector {
+    color: rgb(125, 230, 169);
+}
+
+#id-selector {
+    color: rgb(104, 75, 233); 
+}
+
+input[placeholder] {
+    border: 2px solid rgb(48, 44, 235); 
+}
+
+div.parent span {
+    background-color: rgb(113, 213, 243); 
+}
+
+div > p {
+    background-color: rgb(106, 236, 193); 
+}
+
+div.combo > p.combo-class {
+    color: rgb(28, 56, 82); 
+}
+
+section > p.special {
+    background-color: rgb(233, 213, 127); 
+    color: rgb(238, 64, 64); 
+}
+
+#combo-id[data-info="info"] p {
+    color: rgb(228, 118, 118); 
+}
+
+div#main.container p[data-custom="custom"] {
+    background-color: rgb(247, 236, 201); 
+    color: rgb(255, 0, 0); 
+}
